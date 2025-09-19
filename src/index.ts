@@ -13,6 +13,7 @@
 
 export default {
 	async fetch(request, env, ctx): Promise<Response> {
-		return new Response('Hello World!');
+		// Send every request to the published site.
+		return Response.redirect('', 301);
 	},
 } satisfies ExportedHandler<Env>;
